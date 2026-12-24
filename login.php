@@ -75,7 +75,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Login | Welcome to MyPortfolio</title>
+    <title>Login | MyPortfolio</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
     <style>
         :root {
@@ -307,7 +307,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         <div class="login-card">
             <div class="login-header">
                 <i class="bi bi-person-circle"></i>
-                <p>MyPortfolio</p>
+                <p>Welcome to MyPortfolio</p>
             </div>
 
             <form action="" method="post" id="loginForm">
